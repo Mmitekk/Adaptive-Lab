@@ -25,18 +25,11 @@
 .actions-dialog footer .subtle-button { font-size:15px; }
 
 @media (min-width:1200px) {
-  :root { --preview-height:540px; }
-  .sidebar { width:300px; min-width:300px; padding:35px 20px 25px; }
-  .workspace { margin-left:300px; width:calc(100% - 300px); }
-  .workspace main { max-width:2400px; padding:44px 36px 0; }
-  .topbar { height:86px; padding:0 36px; }
-  .brand { font-size:23px; gap:14px; }
+  .brand { font-size:23px; }
   .brand small { font-size:8px; }
   .workspace-label, .recent-heading { font-size:10px; letter-spacing:1.3px; }
-  .nav-item { font-size:15px; min-height:58px; height:auto; padding:16px 12px; gap:12px; }
-  .nav-item svg { width:24px; height:24px; }
-  .nav-count { font-size:10px; padding:4px 6px; }
-  .recent-item { gap:10px; padding:15px 7px; }
+  .nav-item { font-size:15px; }
+  .nav-count { font-size:10px; }
   .recent-item strong { font-size:12px; }
   .recent-item small, .recent-score, .recent-empty { font-size:10px; }
   .sidebar-bottom > strong { font-size:13px; }
@@ -44,126 +37,87 @@
   .version { font-size:8px; letter-spacing:.5px; }
   .breadcrumb { font-size:13px; }
   .connection { font-size:11px; }
-  .eyebrow { font-size:10px; margin-bottom:20px; }
-  .page-heading { margin-bottom:32px; }
+  .eyebrow { font-size:10px; }
   .page-heading p { font-size:15px; }
-  .heading-mark { margin-right:10px; }
-  .audit-form { padding:28px 28px 0; margin-bottom:34px; }
-  .form-label { font-size:15px; gap:16px; flex-wrap:wrap; }
+  .form-label { font-size:15px; flex-wrap:wrap; }
   .form-label span { font-size:12px; }
-  .url-row { gap:14px; margin-top:16px; }
-  .url-field { height:64px; }
   .url-field input { font-size:17px; }
-  .url-field > svg { width:25px; height:25px; }
   .input-hint { font-size:10px; }
-  .primary-button { font-size:14px; min-height:60px; padding:0 23px; }
-  .primary-button svg { width:22px; height:22px; }
-  .settings-row { gap:16px; margin:22px 0; }
-  .device-select { gap:9px; }
-  .device-select select { font-size:13px; max-width:210px; padding-right:23px; }
-  .device-select > svg:first-child { width:21px; height:21px; }
-  .dimensions { font-size:13px; gap:8px; }
-  .dimensions input { font-size:14px; width:61px; padding:8px 3px; }
-  .mobile-checkbox { display:flex; font-size:11px; gap:8px; }
-  .mobile-checkbox input { width:17px; height:17px; }
-  .mode-control { padding:4px; }
-  .mode-control button { font-size:12px; padding:10px 13px; }
-  .mode-control svg { width:18px; height:18px; }
-  .form-footer { font-size:11px; flex-wrap:wrap; padding:16px 0; gap:14px; }
-  .form-footer > span { gap:10px; flex-wrap:wrap; }
+  .primary-button { font-size:14px; }
+  .device-select select { font-size:13px; }
+  .dimensions { font-size:13px; }
+  .dimensions input { font-size:14px; }
+  .mobile-checkbox { display:flex; font-size:11px; }
+  .mode-control button { font-size:12px; }
+  .form-footer { font-size:11px; flex-wrap:wrap; }
+  .form-footer > span { flex-wrap:wrap; }
   .form-footer button { font-size:11px; }
-  .result-grid { grid-template-columns:minmax(0, 1.15fr) minmax(0, 1fr); gap:30px; }
-  .section-heading { height:auto; min-height:50px; gap:12px; margin-bottom:16px; flex-wrap:wrap; }
+  .result-grid { grid-template-columns:minmax(0, 1.15fr) minmax(0, 1fr); }
+  .section-heading { flex-wrap:wrap; }
   .section-heading h2 { font-size:16px; }
   .small-label { font-size:8px; }
-  .empty-results { min-height:722px; padding:35px 30px 0; }
   .empty-results h3 { font-size:35px; }
-  .empty-description { font-size:14px; line-height:1.7; margin-bottom:32px; }
-  .feature-list { gap:28px; }
+  .empty-description { font-size:14px; line-height:1.7; }
   .feature-list strong { font-size:14px; line-height:1.5; }
   .feature-list p { font-size:12px; line-height:1.6; }
   .feature-number { font-size:11px; }
-  .feature-list > div > svg { width:24px; height:24px; }
-  .empty-bottom { font-size:12px; padding:25px 0; }
-  .preview-column { position:sticky; top:24px; }
+  .empty-bottom { font-size:12px; }
   .preview-badge { font-size:7px; }
-  .preview-toolbar { min-height:68px; height:auto; padding:13px 18px; gap:12px; flex-wrap:wrap; }
+  .preview-toolbar { flex-wrap:wrap; }
   .preview-toolbar > span { font-size:13px; }
   .preview-toolbar small { font-size:11px; }
-  .preview-toolbar select { font-size:11px; width:130px; }
-  .preview-stage { height:640px; padding-top:25px; }
-  .device-frame { width:300px; }
-  .device-screen { height:480px; }
-  .preview-footer { font-size:10px; height:auto; min-height:55px; padding:14px 16px; line-height:1.6; }
+  .preview-toolbar select { font-size:11px; }
+  .preview-footer { font-size:10px; line-height:1.6; }
   .preview-note, .session-notes { font-size:11px; }
-  .preview-note { margin:17px 5px; }
   .phone-empty-message strong { font-size:11px; }
   .phone-empty-message p { font-size:9px; }
-  .score-card { padding:28px 24px; gap:22px; }
-  .score-ring { height:120px; width:120px; min-width:120px; }
   .score-ring strong { font-size:32px; }
   .score-ring span { font-size:8px; }
   .score-eyebrow { font-size:8px; }
-  .score-copy { min-width:0; }
   .score-copy h3 { font-size:20px; }
   .score-copy > p { font-size:12px; line-height:1.6; }
-  .score-counts { font-size:11px; gap:12px; }
-  .report-meta { font-size:11px; line-height:1.6; gap:12px; }
-  .device-strip { gap:9px; margin:12px 0; }
-  .device-strip > button { font-size:13px; padding:14px 10px; gap:10px; }
+  .score-counts { font-size:11px; }
+  .report-meta { font-size:11px; line-height:1.6; }
+  .device-strip > button { font-size:13px; }
   .device-strip small { font-size:9px; }
-  .report-tabs { gap:26px; }
-  .report-tabs button { font-size:15px; padding:18px 2px; }
-  .report-tabs button span { font-size:10px; padding:4px 6px; }
-  .filter-row { gap:12px; }
+  .report-tabs button { font-size:15px; }
+  .report-tabs button span { font-size:10px; }
   .filter-row > span { font-size:9px; }
-  .filter-row select { font-size:12px; max-width:220px; }
-  .check-heading { padding:22px 20px; gap:15px; }
+  .filter-row select { font-size:12px; }
   .check-heading strong { font-size:15px; line-height:1.4; }
-  .check-heading small { font-size:13px; line-height:1.6; margin-top:8px; }
-  .status-icon { width:28px; height:28px; min-width:28px; }
+  .check-heading small { font-size:13px; line-height:1.6; }
   .status-icon.warning { font-size:13px; }
-  .check-details { padding:0 22px 25px 63px; }
   .check-details > p { font-size:13px; }
   .rule-label { font-size:10px; flex-wrap:wrap; }
   .status-tag { font-size:10px; }
   .elements-list > span { font-size:9px; }
-  .elements-list > button { padding:14px 10px; gap:10px; }
   .elements-list code { font-size:12px; }
   .elements-list small { font-size:11px; }
   .report-footnote, .report-footnote button { font-size:11px; }
-  .icon-button { min-width:38px; min-height:38px; }
-  .icon-button svg { width:21px; height:21px; }
-  .subtle-button { font-size:13px; gap:8px; }
-  .dropdown { min-width:265px; top:43px; }
-  .dropdown button { font-size:13px; padding:15px; }
+  .subtle-button { font-size:13px; }
+  .dropdown button { font-size:13px; }
   .notice, .muted { font-size:13px; }
-  .comparison-grid { gap:18px; }
-  .comparison-card > div { font-size:11px; padding:15px; gap:9px; flex-wrap:wrap; }
+  .comparison-card > div { font-size:11px; flex-wrap:wrap; }
   .comparison-card span { font-size:10px; }
-  .network-panel { padding:28px; }
   .network-panel h3 { font-size:18px; }
   .network-stats strong { font-size:29px; }
   .network-stats span { font-size:11px; }
   .network-url { font-size:12px; }
   .network-panel h4 { font-size:15px; }
   .resource-error, .network-panel pre { font-size:11px; }
-  .network-panel pre { padding:15px; }
   .filter-empty { font-size:14px; }
   .progress-heading { font-size:14px; }
   .progress-heading > button { font-size:12px; }
   .progress-panel p { font-size:11px; }
   .error-banner { font-size:14px; }
-  .history-search { max-width:720px; padding:17px; }
   .history-search input { font-size:15px; }
   .history-main h3 { font-size:18px; }
   .history-main p { font-size:14px; }
   .history-main small { font-size:11px; }
-  .history-score { font-size:28px; min-width:100px; }
+  .history-score { font-size:28px; }
   .history-score > small { font-size:10px; }
   .history-empty h2 { font-size:24px; }
   .history-empty p { font-size:15px; }
-  .method-card { padding:35px; }
   .method-number { font-size:10px; }
   .method-card h2 { font-size:25px; }
   .method-card p { font-size:14px; }
@@ -172,25 +126,17 @@
   .method-source { flex-wrap:wrap; }
   .page-footer { font-size:8px; }
   .page-footer button { font-size:11px; }
-  .toast { font-size:13px; left:calc(50% + 150px); }
-  .screenshot-modal header { height:78px; }
+  .toast { font-size:13px; }
   .screenshot-modal header > span { font-size:15px; }
   .screenshot-modal header small { font-size:13px; }
-  .modal-image { height:calc(100% - 78px); }
   .pages-notice p, .pages-notice .subtle-button { font-size:13px; }
-  .actions-dialog { width:min(920px, calc(100vw - 64px)); padding:35px; }
   .actions-dialog header { font-size:12px; }
   .actions-dialog > p, .actions-dialog li { font-size:16px; }
   .actions-warning p { font-size:14px; }
   .actions-dialog footer .primary-button, .actions-dialog footer .subtle-button { font-size:15px; }
 }
 @media (min-width:2200px) {
-  .sidebar { width:330px; min-width:330px; }
-  .workspace { margin-left:330px; width:calc(100% - 330px); }
-  .workspace main { max-width:2400px; padding-left:48px; padding-right:48px; }
-  .topbar { padding-left:48px; padding-right:48px; }
-  .result-grid { gap:40px; grid-template-columns:minmax(0,1.2fr) minmax(0,1fr); }
-  .toast { left:calc(50% + 165px); }
+  .result-grid { grid-template-columns:minmax(0,1.2fr) minmax(0,1fr); }
 }
 @media (max-width:760px) {
   .pages-notice { flex-direction:column; align-items:flex-start; padding:15px; gap:10px; }
